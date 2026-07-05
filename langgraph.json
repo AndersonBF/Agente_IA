@@ -1,0 +1,6 @@
+{
+       "dependencies": ["."],
+       "graphs": {
+           "agente_produtos": "agente_produtos:graph"
+       }
+   }
